@@ -1,0 +1,14 @@
+### get lis of messages
+GET http://localhost:3000/messages
+
+### create messages
+POST http://localhost:3000/messages
+Content-Type: application/json
+
+{
+    "content":"bbbbbbbb"
+}
+
+
+### get messages by Id
+GET http://localhost:3000/messages/624
